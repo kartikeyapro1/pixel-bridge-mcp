@@ -57,14 +57,14 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
-    "@types/node": "^24.19.2",
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "^26.6.12",
     "@types/pngjs": "^6.0.5",
-    "eslint": "^9.39.5",
-    "prettier": "^3.10.1",
-    "typescript": "^5.9.3",
-    "typescript-eslint": "^8.73.0",
-    "vitest": "^4.1.12"
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   },
   "repository": {
     "type": "git",

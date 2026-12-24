@@ -51,7 +51,7 @@
     "docs:tools": "npm run build && node scripts/gen-tool-docs.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.4.0",
+    "@modelcontextprotocol/server": "2.6.0",
     "jpeg-js": "^0.4.4",
     "pngjs": "^7.0.0",
     "zod": "^4.6.7"
